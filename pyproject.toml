@@ -1,0 +1,25 @@
+[project]
+name = "onde-instalar"
+version = "0.1.0"
+description = "Facility location on Rio's street network: covering, p-median and capacitated charger placement with exact MILP, heuristics and LP bounds."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "uvicorn>=0.30",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["onde_instalar*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
